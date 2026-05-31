@@ -9,6 +9,9 @@ import g6 from "@/assets/g6.jpg";
 import g7 from "@/assets/g7.jpg";
 import g8 from "@/assets/g8.jpg";
 import g9 from "@/assets/g9.jpg";
+import g10 from "@/assets/g10.jpg";
+import g11 from "@/assets/g11.jpg";
+import g12 from "@/assets/g12.jpg";
 
 const items = [
   { src: g1, cat: "corte" },
@@ -20,6 +23,9 @@ const items = [
   { src: g7, cat: "Masajes" },
   { src: g8, cat: "Masajes" },
   { src: g9, cat: "barba" },
+  { src: g10, cat: "barba" },
+  { src: g11, cat: "corte" },
+  { src: g12, cat: "corte" },
 ];
 
 const filters = [

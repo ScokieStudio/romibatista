@@ -12,9 +12,9 @@ const columns = [
     image: peloImg,
     items: [
       { name: "Corte clásico", price: "$17.000", desc: "Corte clásico con tijera y máquina" },
-      { name: "Color", price: "$55.000", desc: "Falta descripcion" },
-      { name: "Mechas", price: "$50.000", desc: "Falta descripcion" },
-      { name: "Mechas/corte", price: "$63.000", desc: "Falta descripcion" },
+      { name: "Color", price: "$55.000", desc: "Coloración personalizada con productos profesionales." },
+      { name: "Mechas", price: "$50.000", desc: "Mechas personalizadas para renovar tu estilo." },
+      { name: "Mechas/corte", price: "$63.000", desc: "Mechas + corte profesional adaptado a tu look." },
     ],
   },
   {
@@ -22,9 +22,6 @@ const columns = [
     image: barbaImg,
     items: [
       { name: "Barba", price: "$10.000", desc: "Diseño y arreglo completo de barba" },
-      { name: "Afeitado Clásico", price: "$9.000", desc: "Afeitado clásico con toalla caliente" },
-      { name: "Barba y Navaja", price: "$7.500", desc: "Perfilado con navaja de afeitar" },
-      { name: "Bigote", price: "$5.000", desc: "Diseño y recorte de bigote" },
     ],
   },
   {
@@ -32,9 +29,9 @@ const columns = [
     image: peloybarbaImg,
     items: [
       { name: "Corte y Barba", price: "$19.000", desc: "Corte clásico + diseño de barba" },
-      { name: "Global", price: "$55.000", desc: "Falta descripcion" },
-      { name: "Global/corte", price: "$68.000", desc: "Falta descripcion" },
-      { name: "Lavado", price: "$5.000", desc: "Falta descripcion" },
+      { name: "Global", price: "$55.000", desc: "Coloración global completa con asesoramiento profesional." },
+      { name: "Global/corte", price: "$68.000", desc: "Color global + corte personalizado." },
+      { name: "Lavado", price: "$5.000", desc: "Lavado capilar con productos profesionales." },
     ],
   },
 ];

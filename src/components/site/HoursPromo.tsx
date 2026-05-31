@@ -47,7 +47,7 @@ export function HoursPromo() {
       <section className="bg-gold py-6">
         <div className="mx-auto max-w-6xl px-4 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
           <p className="font-display text-sm md:text-xl uppercase tracking-[0.2em] text-gold-foreground">
-            ¡Llevate un <span className="text-dark">20% OFF</span> en tu primer turno online!
+            ¡Llevate un <span className="text-dark">15% OFF</span> en tu primer turno online!
           </p>
           <a
             href="#contacto"
