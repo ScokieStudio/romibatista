@@ -32,3 +32,8 @@ dist-ssr
 *.sw?
 *.zip
 
+
+# Panel de precios: contraseña inicial y datos locales (no van a git)
+public/admin/config.local.php
+datos-panel/
+ACCESO_PANEL.txt
